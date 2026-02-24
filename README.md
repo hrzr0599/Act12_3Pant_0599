@@ -31,6 +31,16 @@ en la cuarta pagina en appbar mostrar titulo 'iniciar sesion' color azul claro f
 debajo 3 otras casillas color rojo, una que diga Correo, Otra NSS, y otra que diga contraseña
 , y debajo un boton no funcional azul que diga ok
 
+<img width="455" height="784" alt="image" src="https://github.com/user-attachments/assets/496c315e-99f2-423f-8a8e-5c6df0236a4e" />
+
+
+<img width="476" height="783" alt="image" src="https://github.com/user-attachments/assets/2af06f4b-ea4a-4623-9942-2024f3d77850" />
+
+<img width="511" height="771" alt="image" src="https://github.com/user-attachments/assets/7162af89-57cb-4cda-84d4-a58bdada0b1b" />
+
+<img width="474" height="762" alt="image" src="https://github.com/user-attachments/assets/cdc9a63a-18c4-4b36-9cfe-4311855265f4" />
+
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
