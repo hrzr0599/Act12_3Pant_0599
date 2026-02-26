@@ -33,12 +33,21 @@ debajo 3 otras casillas color rojo, una que diga Correo, Otra NSS, y otra que di
 
 <img width="455" height="784" alt="image" src="https://github.com/user-attachments/assets/496c315e-99f2-423f-8a8e-5c6df0236a4e" />
 
-
 <img width="476" height="783" alt="image" src="https://github.com/user-attachments/assets/2af06f4b-ea4a-4623-9942-2024f3d77850" />
 
 <img width="511" height="771" alt="image" src="https://github.com/user-attachments/assets/7162af89-57cb-4cda-84d4-a58bdada0b1b" />
 
 <img width="474" height="762" alt="image" src="https://github.com/user-attachments/assets/cdc9a63a-18c4-4b36-9cfe-4311855265f4" />
+
+
+<img width="1245" height="874" alt="image" src="https://github.com/user-attachments/assets/1521b97f-0c4c-4450-9a56-68efaeb0d1f7" />
+
+<img width="1226" height="868" alt="image" src="https://github.com/user-attachments/assets/dcbf22d3-5971-4c6e-a0f4-71fd1ec13e52" />
+
+<img width="1307" height="870" alt="image" src="https://github.com/user-attachments/assets/e3d648b6-9415-455d-a866-42838255ba3d" />
+
+<img width="1229" height="862" alt="image" src="https://github.com/user-attachments/assets/e574e8d5-dec4-49f3-a7f3-4321bc40c071" />
+
 
 
 ## Getting Started
